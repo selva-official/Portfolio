@@ -11,7 +11,7 @@ const PROFILE = {
   location: 'Chennai, Tamil Nadu, India',
   email: 'selvaebi143@gmail.com',
   phone: '+91 73058 08579',
-  github: 'https://github.com/selvajilo',
+  github: 'https://github.com/selva-official',
   linkedin: 'https://linkedin.com/in/selva-n',
   resume: 'selvaa.pdf',
 };

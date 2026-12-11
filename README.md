@@ -55,7 +55,7 @@ Portfolio/
 No build step is needed. Clone the repository and open `index.html`, or serve the folder:
 
 ```bash
-git clone https://github.com/Selvajilo/Portfolio.git
+git clone https://github.com/selva-official/Portfolio.git
 cd Portfolio
 npx serve .        # or: python -m http.server 8000
 ```
@@ -63,5 +63,5 @@ npx serve .        # or: python -m http.server 8000
 ## Contact
 
 - **LinkedIn:** [linkedin.com/in/selva-n](https://linkedin.com/in/selva-n)
-- **GitHub:** [github.com/Selvajilo](https://github.com/Selvajilo)
+- **GitHub:** [github.com/selva-official](https://github.com/selva-official)
 - **Email:** [selvaebi143@gmail.com](mailto:selvaebi143@gmail.com)
